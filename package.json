@@ -98,7 +98,7 @@
     "eslint": "10.9.1",
     "inline-source-map": "npm:@stackline/inline-source-map@^1.0.0",
     "publint": "0.3.24",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "overrides": {
     "glob@>=13.0.0 <14.0.0": "14.0.9",
